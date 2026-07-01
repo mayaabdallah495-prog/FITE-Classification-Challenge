@@ -1,0 +1,30 @@
+{
+  "members": [
+    "catboost",
+    "lightgbm"
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "cat_params": {
+    "iterations": 500,
+    "learning_rate": 0.05,
+    "depth": 6,
+    "loss_function": "MultiClass",
+    "eval_metric": "Accuracy",
+    "random_seed": 42,
+    "verbose": false
+  },
+  "lgb_params": {
+    "objective": "multiclass",
+    "num_class": 3,
+    "n_estimators": 500,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "random_state": 42,
+    "verbose": -1
+  }
+}
